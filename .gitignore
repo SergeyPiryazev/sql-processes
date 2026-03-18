@@ -1,0 +1,34 @@
+# SQL Server
+*.bak
+*.mdf
+*.ldf
+*.dacpac
+*.bacpac
+*.sqlplan
+*.sql.bak
+
+# SSMS / Azure Data Studio
+.vs/
+*.suo
+*.user
+*.rsuser
+*.ssmssln
+*.ssmssuo
+*.adsworkspace
+*.asdataworkspace
+
+# VS Code (personal settings)
+.vscode/
+
+# Claude
+.claude/
+
+# Logs & temp
+*.log
+*.tmp
+~$*
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
